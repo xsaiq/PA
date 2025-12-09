@@ -1,0 +1,90 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Documentation
+README.md
+*.md
+docs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build outputs
+bin/
+obj/
+out/
+publish/
+*.dll
+*.exe
+*.pdb
+
+# Test files
+*.test
+*.Tests/
+test-results/
+coverage/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Environment files (contains secrets)
+.env
+.env.*
+appsettings.*.json
+!appsettings.json
+
+# Node.js (if any frontend assets)
+node_modules/
+npm-debug.log*
+
+# Package management
+*.nupkg
+.nuget/
+
+# Database files
+*.db
+*.sqlite
+*.mdf
+
+# Certificates and keys
+*.pfx
+*.p12
+*.key
+*.crt
+*.cer
+
+# Security scanning results
+trivy-results.json
+security-scan-results/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+azure-pipelines.yml
